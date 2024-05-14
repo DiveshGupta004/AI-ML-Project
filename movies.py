@@ -4,6 +4,8 @@ import os
 from http.client import IncompleteRead
 from time import sleep
 
+import utils.transport
+import utils.session
 ia = imdb.IMDb()
 
 def search_movie(title, max_retries=3):
